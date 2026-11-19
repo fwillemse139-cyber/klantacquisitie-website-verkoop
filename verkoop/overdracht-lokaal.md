@@ -43,3 +43,9 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - 20 nieuwe demo's live op `https://suerte-demos.vercel.app/<slug>/` (config: `verkoop/tools/configs_2026-11-19.py`), productiedeployment dpl_6zQxV4QPeEVBLXug6qt5Hvukv3LE.
 - 20 concepten staan in Zoho, alle 20 in Notion op "Demo klaar" met volgende actie vrijdag 20-11 bellen. Na versturen status op "Gemaild" zetten.
 - `gen_demo.py` kent nu `contact_h2` (salons: "Een vraag? Neem contact op.").
+
+## Stand 19-11-2026 (tweede batch)
+- Nog 20 demo's live (config: `verkoop/tools/configs_2026-11-19b.py`, foto's in de werkomgeving onder `/mnt/files/suerte/img3/`). Productiedeployment dpl_H4HCF1essotn9hNMuQVg3jA1tfU7.
+- Nieuw in deze batch: sectoren `zorg` (fysiotherapie) en `schoon` (schoonmaak) met eigen stappen en boekteksten.
+- 20 concepten in Zoho, alle 20 in Notion op "Demo klaar", volgende actie vrijdag 20-11 bellen.
+- Let op: demo's bouwen in de werkomgeving als los proces (`build_rest.py <slug> ...`), niet in de Jupyter-kernel; die crashte op geheugen. Houd elke demo onder ca. 3 MB (MW=1100 Q=60 als hij te groot wordt).
