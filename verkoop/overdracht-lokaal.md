@@ -49,3 +49,9 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - Nieuw in deze batch: sectoren `zorg` (fysiotherapie) en `schoon` (schoonmaak) met eigen stappen en boekteksten.
 - 20 concepten in Zoho, alle 20 in Notion op "Demo klaar", volgende actie vrijdag 20-11 bellen.
 - Let op: demo's bouwen in de werkomgeving als los proces (`build_rest.py <slug> ...`), niet in de Jupyter-kernel; die crashte op geheugen. Houd elke demo onder ca. 3 MB (MW=1100 Q=60 als hij te groot wordt).
+
+## Stand 19-11-2026 (derde batch)
+- Nog 20 demo's live (config: `verkoop/tools/configs_2026-11-19c.py`, gedeelde helpers in `verkoop/tools/demo_common.py`, foto's in de werkomgeving onder `/mnt/files/suerte/img4/`). Productiedeployment dpl_Hp48NANFSNqAppkkCHsSJxutKQ6w (65 demo's).
+- Sectoren breder dan bouw: ook garages, rijscholen, kapsalon, haarwerken, yoga en therapie. De bouwbedrijven blijven de kern.
+- De werkomgeving is tussendoor gereset. Het sjabloon (`TPL`) is daarom nu een gedownloade, gedeployde demo. Bouwen gaat met `verkoop/tools/build_rest.py <config> [slug ...]` (MW/Q via omgevingsvariabelen).
+- 20 concepten in Zoho, alle 20 in Notion op "Demo klaar", volgende actie vrijdag 20-11 bellen.
