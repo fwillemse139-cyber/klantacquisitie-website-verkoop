@@ -248,7 +248,7 @@ def body(c):
     <div class="grid">
       <div>
         <span class="label r">Contact</span>
-        <h2 class="h2 r" style="--d:.1s">Vraag of offerte?<br>Neem contact op.</h2>
+        <h2 class="h2 r" style="--d:.1s">{c.get("contact_h2", "Vraag of offerte?<br>Neem contact op.")}</h2>
         <p class="sub r up" style="--d:.2s">{e(c.get("contact_sub", "Bel, mail of plan online. U hoort snel van ons."))}</p>
         <div class="cinfo r up" style="--d:.25s"><a href="tel:{tel}"><span>Telefoon</span><b>{telh}</b></a><a href="mailto:{mail}"><span>E-mail</span><b>{mail}</b></a><div><span>{e(c.get("area_t", "Werkgebied"))}</span><b>{area}</b></div></div>
       </div>

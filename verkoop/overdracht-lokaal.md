@@ -38,3 +38,8 @@ Zet daarna dezelfde connectors aan in claude.ai (Notion, Composio met Vercel, Fi
 ## Stand van zaken (14-10-2026)
 Gemaild, bellen vrijdag 16-10 tussen 16:00 en 17:30: S-Bouw, Bouwservice Eves, Arie, FLM Klusbedrijf, Daktechniek Zoetermeer, Proto Tegelzetbedrijf, Van der Meijde, Allroundbouw, Van Drunen, JR Timmerfabriek (voor 16:30!), Khenech, Klusbedrijf Pijnacker, Maurice Bosman, Ch. Smit & Zoon.
 Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat een placehold.it-afbeelding bij een review).
+
+## Stand 19-11-2026
+- 20 nieuwe demo's live op `https://suerte-demos.vercel.app/<slug>/` (config: `verkoop/tools/configs_2026-11-19.py`), productiedeployment dpl_6zQxV4QPeEVBLXug6qt5Hvukv3LE.
+- 20 concepten staan in Zoho, alle 20 in Notion op "Demo klaar" met volgende actie vrijdag 20-11 bellen. Na versturen status op "Gemaild" zetten.
+- `gen_demo.py` kent nu `contact_h2` (salons: "Een vraag? Neem contact op.").
