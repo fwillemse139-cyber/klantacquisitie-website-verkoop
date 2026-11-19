@@ -55,3 +55,15 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - Sectoren breder dan bouw: ook garages, rijscholen, kapsalon, haarwerken, yoga en therapie. De bouwbedrijven blijven de kern.
 - De werkomgeving is tussendoor gereset. Het sjabloon (`TPL`) is daarom nu een gedownloade, gedeployde demo. Bouwen gaat met `verkoop/tools/build_rest.py <config> [slug ...]` (MW/Q via omgevingsvariabelen).
 - 20 concepten in Zoho, alle 20 in Notion op "Demo klaar", volgende actie vrijdag 20-11 bellen.
+
+## Stand 20-11-2026 (batch van 50)
+- 50 demo's live (config: `verkoop/tools/configs_2026-11-20.py` met de teksten in `cfg20_final.json`). Productiedeployment dpl_4eXLThfSfnM5ZZ2SNuqgDW1WsdV9 (115 demo's).
+- Nieuwe werkwijze voor grote aantallen:
+  1. Kandidaten via OpenStreetMap (Overpass, Zuid-Holland, vakmensen met website) plus Firecrawl-zoekopdrachten op "lorem ipsum" met beroep en plaats.
+  2. `probe.py` scant per site tot ~25 pagina's op Lorem ipsum, John Doe, example.com, Hello world/Voorbeeldpagina; `score.py` rangschikt (zichtbaar op homepage hoger dan verborgen standaardberichten).
+  3. `gather.py` haalt teksten en foto's op; contactvellen met `sheet2.py` om eigen foto's van stock te onderscheiden.
+  4. Teksten per bedrijf via `invoke_llm` met `cfgprompt.txt` (alleen feiten uit de bron), daarna handmatig nagekeken; telefoon en e-mail automatisch tegen de bron gecontroleerd.
+  5. Belhoek (mail-punt 2) en eigen foto's per bedrijf in `plan20.py`; `assemble20.py` maakt de configs.
+- Let op: de werkomgeving reset regelmatig (alles onder `/mnt/files/suerte` weg). Tools staan in de repo; productielijst is te herstellen via GET /v6/deployments/<id>/files.
+- Sectoren in deze batch: bouw/installatie (34), garages en rijschool, fysiotherapie, beauty/wellness. Regio ruimer: ook Rotterdam, Dordrecht, Ridderkerk, Leiden, Hoeksche Waard.
+- 50 concepten in Zoho, alle 50 in Notion op "Demo klaar".

@@ -1,0 +1,38 @@
+Je schrijft de teksten voor een vrijblijvende voorbeeldwebsite (demo) voor een Nederlands lokaal bedrijf. Gebruik UITSLUITEND feiten die letterlijk in de brontekst van hun huidige website staan (hieronder). Verzin niets: geen jaartallen, aantallen, certificaten, prijzen, namen, keurmerken of beloftes die niet in de bron staan. Negeer alle opvultekst (Lorem ipsum, John Doe, Engelse demo-teksten van een thema, voorbeeldadressen in New York e.d.). Geen emoji's. Nederlands, zakelijk-vriendelijk, kort. Gebruik "u" (bij kapper/schoonheidssalon/nagels mag "je"). Noem nooit klanten of referentieprojecten bij naam. Geen reviews of citaten verzinnen.
+
+Lever ALLEEN geldige JSON met precies deze sleutels:
+{
+ "name": volledige bedrijfsnaam zoals op de site,
+ "brand": korte merknaam (max 22 tekens),
+ "brand_sub": korte ondertitel, bv. "Dakdekker, Delft" (max 32 tekens),
+ "initials": 2 of 3 hoofdletters,
+ "title": paginatitel "<Naam> | <wat> in <plaats>" (max 70 tekens),
+ "desc": 1 zin meta-omschrijving (max 160 tekens) met diensten en plaats,
+ "city": vestigingsplaats,
+ "address": straat + huisnummer + plaats als die in de bron staat, anders "",
+ "tel": telefoonnummer in +31-formaat zonder spaties (uit de bron),
+ "tel_h": hetzelfde nummer leesbaar Nederlands genoteerd (bv. "06 12 34 56 78" of "070 123 45 67"),
+ "email": e-mailadres van het bedrijf uit de bron (geen webbouwer, geen voorbeeldadres),
+ "cta": knoptekst, bv. "Offerte aanvragen" of "Afspraak maken",
+ "eyebrow": regel boven de kop, bv. "Dakdekker in Delft en omgeving",
+ "h1a": eerste deel kop (2-3 woorden),
+ "h1b": tweede deel kop met precies een woord in <em></em>, eindigend op een punt,
+ "lead": 1-2 zinnen onder de kop (max 170 tekens),
+ "facts": 3 paren [groot, klein] met korte feiten uit de bron (bv. ["1998","opgericht"], ["Gratis","offerte"], ["Delft","en omgeving"]); als er geen harde feiten zijn: plaats/werkgebied en diensten,
+ "intro_h2": 2-4 woorden, "intro_soft": 2-5 woorden (vervolg van intro_h2),
+ "intro_big": 1-2 zinnen over het bedrijf (max 200 tekens),
+ "intro_span": 1 korte zin (max 90 tekens),
+ "svc_sub": korte zin boven de diensten,
+ "services": 3 objecten {"title": max 30 tekens, "text": max 45 tekens} met hun belangrijkste diensten,
+ "svc_list": 4 paren [kort, zin] met kenmerken (max 14 + 24 tekens),
+ "about_h2": korte kop over het bedrijf of de eigenaar,
+ "about": 2 korte alinea's (elk max 220 tekens),
+ "sign": ondertekening (naam eigenaar als die in de bron staat, anders bedrijfsnaam),
+ "cta_label": korte vraag, bv. "Lekkage of een nieuw dak nodig?",
+ "cta_h2": korte uitnodiging, bv. "Vraag vrijblijvend een offerte.",
+ "perks": 3 korte voordelen (max 28 tekens), de derde is altijd "Bevestiging direct in uw mail",
+ "chips": 5 korte keuzes voor het afspraakformulier (diensten, max 18 tekens),
+ "area_html": adres en/of werkgebied, regels gescheiden door <br>,
+ "mail0": 1 zin: "Klanten plannen zelf online ..." passend bij het bedrijf,
+ "mail2": 1 zin over wat het voorbeeld laat zien met een concreet sterk punt uit de bron (geen verzinsels)
+}
