@@ -25,7 +25,9 @@ Daarom heb ik alvast een voorbeeld gemaakt van hoe [uw/jullie] website eruit zou
 
 Het is volledig vrijblijvend en het voorbeeld kost niets.
 
-Ik bel [u/jullie] [dag] even om te horen wat [u/jullie] ervan [vindt/vinden]. Liever zelf bellen of appen? Dat kan op +31 6 24 57 55 30.
+Ik bel [u/jullie] [dag] even om te horen wat [u/jullie] ervan [vindt/vinden]. Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 30 minuten: https://calendly.com/floriswillemse-suertemarketing/30min
+
+Bellen of appen kan ook, op +31 6 24 57 55 30.
 
 Met vriendelijke groet,
 
@@ -45,7 +47,9 @@ Beste [Voornaam],
 
 Ik heb een paar keer geprobeerd te bellen, maar ik snap dat jullie op de bouw staan. Het voorbeeld staat nog steeds online: **[demo-link]**
 
-Vindt u het interessant? Stuur dan gerust een appje naar +31 6 24 57 55 30 met een moment dat schikt. Dan bel ik u kort terug, in 10 minuten bent u bijgepraat.
+Vindt u het interessant? Plan dan zelf een kort gesprek in: https://calendly.com/floriswillemse-suertemarketing/30min
+
+Of stuur gerust een appje naar +31 6 24 57 55 30 met een moment dat schikt. Dan bel ik u kort terug, in 10 minuten bent u bijgepraat.
 
 Groet,
 Floris Willemse

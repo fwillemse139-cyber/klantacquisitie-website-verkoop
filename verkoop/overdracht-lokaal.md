@@ -67,3 +67,7 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - Let op: de werkomgeving reset regelmatig (alles onder `/mnt/files/suerte` weg). Tools staan in de repo; productielijst is te herstellen via GET /v6/deployments/<id>/files.
 - Sectoren in deze batch: bouw/installatie (34), garages en rijschool, fysiotherapie, beauty/wellness. Regio ruimer: ook Rotterdam, Dordrecht, Ridderkerk, Leiden, Hoeksche Waard.
 - 50 concepten in Zoho, alle 50 in Notion op "Demo klaar".
+
+## Calendly (27-11-2026)
+- Link: https://calendly.com/floriswillemse-suertemarketing/30min (event "30 Minute Meeting", Google Meet).
+- In `mailhtml()` komt na "Ik bel u vrijdag even om te horen wat u ervan vindt." de zin: "Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 30 minuten: <link>. Bellen of appen kan ook, op +31 6 24 57 55 30."
