@@ -25,7 +25,7 @@ Daarom heb ik alvast een voorbeeld gemaakt van hoe [uw/jullie] website eruit zou
 
 Het is volledig vrijblijvend en het voorbeeld kost niets.
 
-Ik bel [u/jullie] [dag] even om te horen wat [u/jullie] ervan [vindt/vinden]. Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 30 minuten: https://calendly.com/floriswillemse-suertemarketing/30min
+Ik bel [u/jullie] [dag] even om te horen wat [u/jullie] ervan [vindt/vinden]. Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 15 of 30 minuten: https://calendly.com/floriswillemse-suertemarketing/30min
 
 Bellen of appen kan ook, op +31 6 24 57 55 30.
 

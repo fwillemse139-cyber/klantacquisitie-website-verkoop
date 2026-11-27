@@ -69,5 +69,5 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - 50 concepten in Zoho, alle 50 in Notion op "Demo klaar".
 
 ## Calendly (27-11-2026)
-- Link: https://calendly.com/floriswillemse-suertemarketing/30min (event "30 Minute Meeting", Google Meet).
-- In `mailhtml()` komt na "Ik bel u vrijdag even om te horen wat u ervan vindt." de zin: "Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 30 minuten: <link>. Bellen of appen kan ook, op +31 6 24 57 55 30."
+- Link: https://calendly.com/floriswillemse-suertemarketing/30min (event "Kennismaking (15 of 30 minuten)", klant kiest de duur, Google Meet).
+- In `mailhtml()` komt na "Ik bel u vrijdag even om te horen wat u ervan vindt." de zin: "Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 15 of 30 minuten: <link>. Bellen of appen kan ook, op +31 6 24 57 55 30."

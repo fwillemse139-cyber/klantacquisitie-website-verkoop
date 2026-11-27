@@ -17,7 +17,7 @@ Floris Willemse (Suerte Marketing) verkoopt websites aan lokale bedrijven. Als h
 - Geen verzonnen reviews.
 - Onderwerp: "[Bedrijfsnaam], ik heb uw website alvast vernieuwd".
 - Werktelefoon Floris: +31 6 24 57 55 30.
-- Calendly (afspraak inplannen, 30 min): https://calendly.com/floriswillemse-suertemarketing/30min. Zet deze link in elke demo- en opvolgmail, direct na de zin over vrijdag bellen: "Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 30 minuten: [link]".
+- Calendly (kennismaking, 15 of 30 min, de klant kiest): https://calendly.com/floriswillemse-suertemarketing/30min. Zet deze link in elke demo- en opvolgmail, direct na de zin over vrijdag bellen: "Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 15 of 30 minuten: [link]".
 
 ## Publiceren (stand 16-11-2026)
 - Vercel (Hobby) zit op de limiet van 200 projecten. Nieuwe projecten `<bedrijf>-demo` lukken niet meer.
