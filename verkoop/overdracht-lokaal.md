@@ -71,3 +71,11 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 ## Calendly (27-11-2026)
 - Link: https://calendly.com/floriswillemse-suertemarketing/30min (event "Kennismaking (15 of 30 minuten)", klant kiest de duur, Google Meet).
 - In `mailhtml()` komt na "Ik bel u vrijdag even om te horen wat u ervan vindt." de zin: "Liever zelf een moment kiezen? Plan dan hier een kort gesprek van 15 of 30 minuten: <link>. Bellen of appen kan ook, op +31 6 24 57 55 30."
+
+## Stand 30-11-2026 (batch van 25)
+- Incident: op 25-11 heeft een andere sessie een React-site (Suerte Marketing) als productie in `suerte-demos` gezet, waardoor alle demo's een 404 gaven. Hersteld op 30-11: alle oude demo's terug, en de gebouwde marketingsite (`dist`) staat nu op de hoofdpagina. Gebruik `suerte-demos` niet voor andere sites.
+- 25 demo's live (config: `verkoop/tools/configs_2026-11-30.py`, teksten in `cfg30_final.json`, plan in `plan30.py`, bouw met `assemble30.py`). Productiedeployment dpl_8CeCWX9AxhXk1r5xy3v66v7BYVbW (156 bestanden).
+- Werkomgeving heeft maar ~1 GB geheugen: probe met max 8-10 sites tegelijk (`probe2.py`-variant met 3 pagina-threads), anders crasht de sandbox. `invoke_llm` niet in threads aanroepen (blijft hangen); sequentieel, 3 per cel.
+- Overpass (OpenStreetMap) gaf deze keer geen antwoord; kandidaten kwamen uit Firecrawl-zoekopdrachten ("lorem ipsum", "En nog een WordPress site", "Hello world" met beroep en plaats).
+- Afgevallen (niet opnieuw): internoschilderwerken (Den Bosch), taloart (Diepenheim), fiechterdaksystemen, bylika, vaniwaardenbouw, relabouw, marcbouwenmontage, fijneverzorgdevoeten (Groningen), impersiglobalbv (Almere), carlonoort (plaats onbekend), at-mels, blueheartdelft, gpinstallaties, schoonheidsenpedicuresalon (geen e-mail), adriaansen-onderhoud (geen telefoon), 112loodgieterrotterdam en kapsalon108 (alleen demo-e-mail), hetschildersteam (plaats onbekend), drivingschooldenhaag (reserve).
+- 25 concepten in Zoho met de Calendly-zin, alle 25 in Notion op "Demo klaar" met volgende actie vrijdag 4-12 bellen.
