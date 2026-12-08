@@ -92,3 +92,11 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - Mix: bouw/schilder/hovenier/kozijnen (6), garages (2), rijschool (1), schoonheidssalon (1).
 - Afgevallen: mkdakwerken (Uden), uniekbouw (Friesland), dellebeke-installateurs (Zeeland), verburg-loodgieter (geen e-mail), dedaktopper (plaats onbekend), rovekamprenovaties en keijzerdakbedekking (placeholder niet meer te zien). Reserves: rijschoollaari.com (Den Haag, "Hello world"), debbyhaarstudio.nl (Rotterdam, geen e-mail op site).
 - 10 concepten in Zoho met Calendly-zin, alle 10 in Notion op "Demo klaar" met volgende actie vrijdag 11-12 bellen.
+
+## Stand 08-12-2026 (derde batch van 20)
+- 20 demo's live (config: `verkoop/tools/configs_2026-12-08c.py`, teksten in `cfg60_final.json` in de werkomgeving, plan in `plan60.py`, bouw met `assemble60.py`). Productiedeployment dpl_AZ923EMmJmex4cuasPxiwTHZepXq (196 bestanden).
+- Nieuwe beeldpools: KRAAM (kraamzorg) en FIT (sportschool; Fitnessclub HS is alleen voor vrouwen, dus geen mannenfoto's).
+- Klanten: Haarstyl (Poeldijk), Schildersbedrijf Rijnmond (Bergschenhoek), Crystal Chi Studio, Pronk Elektra, Rijschool Laari, Fitnessclub HS, Kraamzorg Amrani (Den Haag), Jean Paul Kappers, Fris Cleaning, Rioolservice 010, Bouwbedrijf AlexC, Berchemi Schilders, Mekel Bouwadvies (Rotterdam), Steev Hoveniers (Lekkerkerk), Studio voor Cosmeopathy (Zoetermeer), Beautyfull feet (Valkenburg), Berkdar Klusbedrijf (Vlaardingen), Van der Zon Hovenier (Hazerswoude-Rijndijk), The Clean Window (Ridderkerk), Heijdra Services (Delft).
+- Let op: Rioolservice 010 heeft het mailadres van Regioriool op de site staan.
+- Afgevallen (niet opnieuw): buiten regio bouwbedrijfdelaat, hamglas, impersiglobalbv, gomesschilderwerken, ramo; geen bruikbaar telefoonnummer of e-mail: cvservicerotterdam, allroundklusbedrijfkoot, luijtenverwarming, sisebeauty, viphair-beauty, superworks, beautysalon-magnifique, kapsalonferihan, kapsalonlabella, yalistukadoors, beautycentrumhongkong, mwbouwgroep; geen gegevens: ruigrokkitwerken. Stonden al in Notion: drevijn, schoenmeijer, kizil, warmteenzo, dvanamerongen, acsrijnmond, idinbeeld, schilderwerkenarjanratsma, daallin.
+- 20 concepten in Zoho met Calendly-zin, alle 20 in Notion op "Demo klaar" met volgende actie vrijdag 11-12 bellen.

@@ -1,0 +1,32 @@
+# key: (demo-slug, sector, pool, own-indices, mail1)
+PLAN = {
+'haarstyl': ('haarstyl-poeldijk', 'salon', 'HAIR', [1], "Op uw homepage staat onder 'Keratine' nog 'Lorem Ipsum' in plaats van een uitleg van de behandeling."),
+'schildersbedrijf-rijnmond': ('schildersrijnmond-bergschenhoek', 'bouw', 'SCHILDER', [0,2,4,6,1,3], "Op uw homepage staat bij het onderdeel over 'Laatste schilderbeurt' nog 'Lorem ipsum dolor sit amet' als tekst."),
+'crystalchistudio': ('crystalchi-denhaag', 'salon', 'BEAUTY', [], "Op uw contactpagina staat nog een voorbeeldtekst over 'The Patio Time Cafe' in Londen met 'Lorem ipsum', en uw homepage toont het bericht 'Hello world!'."),
+'pronk-elektra': ('pronkelektra-denhaag', 'bouw', 'ELEC', [1,2], "Op uw homepage staat onder 'Wat onze klanten zeggen' nog 'John Doe' met 'Lorem ipsum' in plaats van echte reviews."),
+'jeanpaulkappers': ('jeanpaulkappers-rotterdam', 'salon', 'HAIR', [], "Op uw site staat nog het standaardbericht 'Hello world!' van WordPress, met 'admin' als auteur."),
+'steev-hoveniers': ('steevhoveniers-lekkerkerk', 'bouw', 'GARDEN', [0,4,7,11,9], "Op uw homepage en blogpagina staat nog 'Titel v.d. blogpagina, Vul hier uw titel in' en 'I am text block. Click edit button to change this text.'"),
+'rijschoollaari': ('rijschoollaari-denhaag', 'garage', 'DRIVE', [], "Op uw site staat onder uw eigen menu nog het standaardbericht 'Hello world! Welcome to WordPress.'"),
+'fris-cleaning': ('friscleaning-rotterdam', 'bouw', 'CLEAN', [], "Op uw homepage en dienstenpagina staat bij de offerteknop nog 'Lorem ipsum dolor sit amet', en er staat nog een 'Hello world!'-bericht online."),
+'rioolservice010': ('rioolservice010-rotterdam', 'bouw', 'LOOD', [0,7], "Op uw pagina 'Over ons' staat nog 'Voeg je koptekst hier toe' met 'Lorem ipsum', en er staan nog een 'Hello world!'-bericht en een 'Sample Page' online."),
+'fitnessclubhs': ('fitnessclubhs-denhaag', 'salon', 'FIT', [], "Op uw homepage staat onder 'Reviews van onze klanten' nog 'Lorem ipsum dolor sit amet' in plaats van echte ervaringen van leden."),
+'alexcbouwbedrijf': ('alexcbouw-rotterdam', 'bouw', 'BOUW', [0,1,7,10,6,9], "Op uw homepage staat bij de klantervaringen nog 'Engineering Manager Hendrik Jan' met 'Lorem ipsum', plus de losse code '[trustindex no-registration=google]'."),
+'berchemischilders': ('berchemi-rotterdam', 'bouw', 'SCHILDER', [1,3,6,7,5], "Op uw contact- en dienstenpagina staat nog 'Lorem ipsum dolor' als tekst, en er staat nog een 'Hello world!'-bericht online."),
+'cosmeopathy': ('cosmeopathy-zoetermeer', 'salon', 'MASSAGE', [3,8,11,4], "Onderaan elke pagina, bij 'oysha', staat nog 'Lorem ipsum dolor sit amet' als tekst."),
+'beautyfull-feet': ('beautyfullfeet-valkenburg', 'salon', 'BEAUTY', [5,11], "Op uw homepage staan nog Engelse voorbeeldberichten zoals 'April massage special' en een reactie van 'Mr WordPress op Hello world!'."),
+'berkdarklusbedrijf': ('berkdar-vlaardingen', 'bouw', 'BOUW', [2,3,4,5], "Op uw blogpagina staat nog 'What is Lorem Ipsum?' en op 'Over ons' staat onder 'Meet our team' nog 'Lorem ipsum dolor sit amet'."),
+'mekelbouwadvies': ('mekelbouwadvies-rotterdam', 'bouw', 'BOUW', [], "Op uw homepage staat onder 'Klant recensies' nog 'Lorem ipsum dolor sit amet' in plaats van echte recensies."),
+'zonhovenier': ('vanderzon-hazerswoude', 'bouw', 'GARDEN', [], "Op uw pagina 'Informatie' staat nog de standaardtekst 'vervangen door een eigen afbeelding, bijvoorbeeld een foto van de directeur' met 'Lorem ipsum'."),
+'kraamzorgamrani': ('kraamzorgamrani-denhaag', 'zorg', 'KRAAM', [], "Op uw homepage staat na 'een fijne en vertrouwde kraamtijd!' nog 'Lorem ipsum dolor sit amet' als tekst."),
+'thecleanwindow': ('thecleanwindow-ridderkerk', 'bouw', 'WINDOW', [0,3,8,11,1], "Op uw homepage staat onder 'Tekst blok met uitgebreide points voor een dienst' nog een 'Lorem ipsum'-citaat van 'John Doe, Eigenaar'."),
+'heijdraservices': ('heijdra-delft', 'bouw', 'SLOOP', [0,4,6,11,2], "Op uw site staat bij 'Our location' nog 'Lorem ipsum dolor sit amet' in plaats van uw adres."),
+}
+FIX = {
+'zonhovenier': dict(h1b='goede <em>handen</em>.'),
+'schildersbedrijf-rijnmond': dict(city='Bergschenhoek', email='info@schildersbedrijf-rijnmond.nl'),
+'rijschoollaari': dict(city='Den Haag', tel='+31643986905', tel_h='06 43 98 69 05', email='rijschoolfatimalaari@outlook.com'),
+'kraamzorgamrani': dict(city='Den Haag', tel='+31648682187', tel_h='06 48 68 21 87', email='info@kraamzorgamrani.nl'),
+'crystalchistudio': dict(tel_h='06 38 43 50 28'), 'pronk-elektra': dict(tel_h='06 52 41 12 48'),
+'steev-hoveniers': dict(tel_h='06 14 26 07 85'), 'berchemischilders': dict(tel_h='06 33 01 43 56'),
+'berkdarklusbedrijf': dict(tel_h='06 38 03 88 94'), 'mekelbouwadvies': dict(tel_h='06 41 26 53 70'),
+}
