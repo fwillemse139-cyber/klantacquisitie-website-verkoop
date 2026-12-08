@@ -86,3 +86,9 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - Kandidaten via Firecrawl ("lorem ipsum", "Hello world", "Sample Page" + beroep + plaats). Probe met max 6-8 sites tegelijk; in een wachtlus nooit `pgrep -f` op een tekst die in de eigen opdrachtregel staat.
 - Afgevallen: bouwbedrijfdarsibv (Amsterdam), bakkerbouw-aannemer (Blaricum), bckroon, thuismeesters, roysnijders-stucadoorsbedrijf en klusbedrijfmp (geen telefoon). Reserves nog niet gebruikt: wakumbouw.nl (Nootdorp) en bouwbedrijfzoetermeer.nl (alleen "Hello world").
 - 10 concepten in Zoho met Calendly-zin, alle 10 in Notion op "Demo klaar" met volgende actie vrijdag 11-12 bellen.
+
+## Stand 08-12-2026 (tweede batch van 10)
+- 10 demo's live (config: `verkoop/tools/configs_2026-12-08b.py`, teksten in `cfg50_final.json`, plan in `plan50.py`). Productiedeployment dpl_7tKvLyaRb9HAbqHubgodNZibUiwg (176 bestanden).
+- Mix: bouw/schilder/hovenier/kozijnen (6), garages (2), rijschool (1), schoonheidssalon (1).
+- Afgevallen: mkdakwerken (Uden), uniekbouw (Friesland), dellebeke-installateurs (Zeeland), verburg-loodgieter (geen e-mail), dedaktopper (plaats onbekend), rovekamprenovaties en keijzerdakbedekking (placeholder niet meer te zien). Reserves: rijschoollaari.com (Den Haag, "Hello world"), debbyhaarstudio.nl (Rotterdam, geen e-mail op site).
+- 10 concepten in Zoho met Calendly-zin, alle 10 in Notion op "Demo klaar" met volgende actie vrijdag 11-12 bellen.
