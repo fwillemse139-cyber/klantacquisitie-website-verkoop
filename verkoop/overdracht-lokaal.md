@@ -84,5 +84,5 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - 10 demo's live (config: `verkoop/tools/configs_2026-12-08.py`, teksten in `cfg40_final.json`, plan in `plan40.py`). Productiedeployment dpl_4LSzot8nM3NMdajoM9g8eMEKy1CP (166 bestanden).
 - Werkomgeving was weer gereset; herstel: tools-tar uploaden, sjabloon van een live demo downloaden, productielijst via GET /v6/deployments/<id>/files + HTTP-groottes.
 - Kandidaten via Firecrawl ("lorem ipsum", "Hello world", "Sample Page" + beroep + plaats). Probe met max 6-8 sites tegelijk; in een wachtlus nooit `pgrep -f` op een tekst die in de eigen opdrachtregel staat.
-- Afgevallen: bouwbedrijfdarsibv (Amsterdam), bakkerbouw-aannemer (Blaricum), bckroon, thuismeesters, roysnijders-stucadoorsbedrijf en klusbedrijfmp (geen telefoon), dekluszus-reserves wakumbouw en bouwbedrijfzoetermeer nog niet gebruikt (alleen "Hello world").
+- Afgevallen: bouwbedrijfdarsibv (Amsterdam), bakkerbouw-aannemer (Blaricum), bckroon, thuismeesters, roysnijders-stucadoorsbedrijf en klusbedrijfmp (geen telefoon). Reserves nog niet gebruikt: wakumbouw.nl (Nootdorp) en bouwbedrijfzoetermeer.nl (alleen "Hello world").
 - 10 concepten in Zoho met Calendly-zin, alle 10 in Notion op "Demo klaar" met volgende actie vrijdag 11-12 bellen.
