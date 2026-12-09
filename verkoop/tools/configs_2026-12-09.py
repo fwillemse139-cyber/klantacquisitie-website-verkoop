@@ -1,4 +1,4 @@
-"""Batch 08-12-2026 (20 demo's, derde batch). Teksten uit cfg70_final.json (gegenereerd uit de eigen sites, handmatig nagekeken)."""
+"""Batch 09-12-2026 (25 demo's). Teksten uit cfg70_final.json (gegenereerd uit de eigen sites, handmatig nagekeken)."""
 import os, sys, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from demo_common import *  # noqa

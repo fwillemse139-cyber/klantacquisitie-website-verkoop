@@ -4,7 +4,7 @@ PLAN = {
 'mdbdaktechniek': ('mdbdaktechniek-hiambacht', 'bouw', 'DAK', [2,3,8,10,5,9], "Op uw site staat nog het standaardbericht 'Hallo wereld!' van WordPress, onder de categorie 'Geen categorie'."),
 'duckdekker': ('duckdekker-denhaag', 'bouw', 'DAK', [1,2,5,10,4,7], "Op uw homepage staat bij Dakreparatie en Dakisolatie nog 'Foto door: John Doe' als bijschrift."),
 'rblbouw': ('rblbouw-zwijndrecht', 'bouw', 'BOUW', [2,1,9,11,10,7], "Op uw pagina 'Werkzaamheden' staat bij Tegelwerk nog 'Lorem ipsum dolor sit amet' in plaats van een uitleg."),
-'hoveniersbedrijfspaans': ('hoveniersbedrijfspaans-rijswijk', 'bouw', 'GARDEN', [0,1,6,4], "Op uw pagina 'Dit doe ik voor u' staat onder Contact nog 'Lorem ipsum dolor sit amet' als tekst."),
+'hoveniersbedrijfspaans': ('hoveniersbedrijfspaans-delft', 'bouw', 'GARDEN', [0,1,6,4], "Op uw pagina 'Dit doe ik voor u' staat onder Contact nog 'Lorem ipsum dolor sit amet' als tekst."),
 'ecoplangroen': ('ecoplangroen-capelle', 'bouw', 'GARDEN', [4,7,10,9,5,6], "Op uw pagina's voor zakelijke tuinaanleg en tuinontwerp staat nog 'Materiaal X, Materiaal Y, Materiaal Z' met 'Lorem ipsum'."),
 'bestratingen-rotterdam': ('bestratingenrotterdam', 'bouw', 'GARDEN', [4,3,9,10,7,8], "Op uw pagina 'Over ons' staat onder 'Hoe is Bestratingen Rotterdam ontstaan?' nog 'Lorem ipsum dolor sit amet' in plaats van uw verhaal."),
 'verdonktuinaanleg': ('verdonktuinaanleg-zoetermeer', 'bouw', 'GARDEN', [0,2,3], "Op uw reviewpagina staat onder 'What they said' nog 'Lorem ipsum dolor sit amet' in plaats van echte reviews."),
@@ -27,6 +27,13 @@ PLAN = {
 'vsmsloopwerken': ('vsmsloopwerken-leiderdorp', 'bouw', 'SLOOP', [], "Op uw blogpagina staat tussen uw projecten nog het standaardbericht 'Hello world! Welcome to WordPress.'"),
 }
 FIX = {
+'duckdekker': {'email': 'info@duckdekker.nl', 'tel': '+31702042210', 'tel_h': '070 204 22 10'},
+'rblbouw': {'city': 'Zwijndrecht'},
+'duro-techniek': {'city': 'Barendrecht'},
+'mrnbv': {'city': 'Den Haag'},
+'mdbdaktechniek': {'city': 'Hendrik-Ido-Ambacht'},
+'rvadakbedekking': {'email': 'info@rvadakbedekking.nl'},
+'dezonelektrotechniek': {'email': 'info@dezonelektrotechniek.nl'},
 'simkro': {'city': 'Den Haag', 'name': 'SimKro Totaalbouw en Hijsen', 'brand': 'SimKro'},
 'rhandyman': {'email': 'info@rhandyman.nl'},
 'gumbs-onderhoud': {'email': 'james_gumbs@outlook.com'},
