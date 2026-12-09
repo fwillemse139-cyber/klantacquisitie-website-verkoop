@@ -4,7 +4,7 @@
 - Website nu: https://www.vsmsloopwerken.nl/
 - E-mail: info@vsmsloopwerken.nl
 - Telefoon: 071 30 30 500
-- Status (09-12-2026): demo klaar, concept staat in Zoho. Na versturen: bellen vrijdag 11-12.
+- Status (09-12-2026): gemaild op 09-12-2026. Volgende stap: bellen vrijdag 11-12.
 
 ## Mail (concept in Zoho)
 

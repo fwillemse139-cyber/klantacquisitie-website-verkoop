@@ -107,4 +107,4 @@ Reserve: Glashandel Berserik, Den Haag (glas-in-lood atelier; op hun site staat 
 - Let op: Gumbs gebruikt een Outlook-adres (james_gumbs@outlook.com).
 - Afgevallen (niet opnieuw): regio onbekend oneills; buiten regio kozijnensolution, bruca, hartman, haans, keijzerverbouwingen, lenw, add-daktechniek, hegeraat.
 - Werkomgeving: bestanden uit de repo ophalen via raw.githubusercontent met de commit-SHA, niet met de branchnaam (die wordt door de CDN gecachet en geeft oude versies). MCP-calls stoppen na 60 seconden: lang werk (bouwen, deployen, Zoho) in een achtergrondthread draaien en kort pollen; `vx()` slikt prints in threads, dus resultaten in een variabele zetten.
-- 25 concepten in Zoho met Calendly-zin, alle 25 in Notion op "Demo klaar" met volgende actie vrijdag 11-12 bellen.
+- Alle 25 mails op 09-12 verstuurd (Calendly-zin erin), concepten opgeruimd. In Notion op "Gemaild" met volgende actie vrijdag 11-12 bellen.

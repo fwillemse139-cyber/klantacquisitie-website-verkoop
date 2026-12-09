@@ -4,7 +4,7 @@
 - Website nu: https://bestratingen-rotterdam.nl/
 - E-mail: info@bestratingen-rotterdam.nl
 - Telefoon: 06 16 100 411
-- Status (09-12-2026): demo klaar, concept staat in Zoho. Na versturen: bellen vrijdag 11-12.
+- Status (09-12-2026): gemaild op 09-12-2026. Volgende stap: bellen vrijdag 11-12.
 
 ## Mail (concept in Zoho)
 
