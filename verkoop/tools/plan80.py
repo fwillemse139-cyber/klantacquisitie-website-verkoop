@@ -33,5 +33,7 @@ FIX = {
 'glasdesign': {'city': 'Schiedam'},
 'yhinstallatie': {'city': 'Bergschenhoek'},
 'vostuinaanleg': {'city': 'Rotterdam'},
-'trd108': {'name': 'Tradette'},
+'trd108': {'name': 'Tradette', 'h1a': 'Luxe badkamers', 'h1b': 'met <em>maatwerk</em>.'},
+'bouwmaker': {'h1a': 'Bouwen met', 'h1b': 'het oog van een <em>architect</em>.'},
+'stijnen': {'h1a': 'Uw installateur', 'h1b': 'in <em>Vlaardingen</em>.'},
 }
