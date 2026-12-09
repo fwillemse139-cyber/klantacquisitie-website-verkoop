@@ -38,3 +38,14 @@ FIX = {
 'rhandyman': {'email': 'info@rhandyman.nl'},
 'gumbs-onderhoud': {'email': 'james_gumbs@outlook.com'},
 }
+FIX.update({
+'mrnbv': {'city': 'Den Haag', 'mail0': 'Klanten plannen zelf online een kennismaking voor hun verbouwing of renovatie.', 'mail2': 'Het voorbeeld laat stukadoorswerk, schilderwerk en complete renovaties overzichtelijk zien.'},
+'simkro': {'city': 'Den Haag', 'name': 'SimKro Totaalbouw en Hijsen', 'brand': 'SimKro', 'mail0': 'Aannemers plannen zelf online de inzet van een verreiker met machinist.', 'mail2': 'Het voorbeeld laat de verreiker met een werkhoogte tot 26 meter direct zien.'},
+'hvanhoek': {'mail0': 'Klanten plannen zelf online een afspraak voor hun verbouwing.'},
+'vaneltenelektro': {'mail0': 'Klanten plannen zelf online een afspraak voor elektrotechnisch werk.'},
+'hameni': {'mail0': 'Klanten plannen zelf online een adviesgesprek bij hen thuis.'},
+'vsmsloopwerken': {'mail0': 'Opdrachtgevers vragen zelf online een offerte aan voor sloopwerk.'},
+'rhandyman': {'email': 'info@rhandyman.nl', 'mail0': 'Klanten vragen zelf online een offerte aan voor timmerwerk.'},
+'stapisolatie': {'mail2': 'Het voorbeeld laat direct zien dat Stap Isolatie 15 jaar ervaring en 10 jaar garantie biedt.'},
+'rblbouw': {'city': 'Zwijndrecht', 'h1a': 'Maak uw droomhuis.', 'h1b': 'Het begint <em>hier</em>.'},
+})
