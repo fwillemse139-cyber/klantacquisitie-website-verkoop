@@ -1,0 +1,33 @@
+# Batch 09-12-2026 (25). key: (demo-slug, sector, pool, own-indices, mail1)
+PLAN = {
+'globalroofcare': ('globalroofcare-dordrecht', 'bouw', 'DAK', [1,2,3], "Op uw homepage en dienstenpagina staat nog 'Lorem ipsum dolor sit amet' en 'Lorem Inceptos ornare potenti' als tekst."),
+'mdbdaktechniek': ('mdbdaktechniek-hiambacht', 'bouw', 'DAK', [2,3,8,10,5,9], "Op uw site staat nog het standaardbericht 'Hallo wereld!' van WordPress, onder de categorie 'Geen categorie'."),
+'duckdekker': ('duckdekker-denhaag', 'bouw', 'DAK', [1,2,5,10,4,7], "Op uw homepage staat bij Dakreparatie en Dakisolatie nog 'Foto door: John Doe' als bijschrift."),
+'rblbouw': ('rblbouw-zwijndrecht', 'bouw', 'BOUW', [2,1,9,11,10,7], "Op uw pagina 'Werkzaamheden' staat bij Tegelwerk nog 'Lorem ipsum dolor sit amet' in plaats van een uitleg."),
+'hoveniersbedrijfspaans': ('hoveniersbedrijfspaans-rijswijk', 'bouw', 'GARDEN', [0,1,6,4], "Op uw pagina 'Dit doe ik voor u' staat onder Contact nog 'Lorem ipsum dolor sit amet' als tekst."),
+'ecoplangroen': ('ecoplangroen-capelle', 'bouw', 'GARDEN', [4,7,10,9,5,6], "Op uw pagina's voor zakelijke tuinaanleg en tuinontwerp staat nog 'Materiaal X, Materiaal Y, Materiaal Z' met 'Lorem ipsum'."),
+'bestratingen-rotterdam': ('bestratingenrotterdam', 'bouw', 'GARDEN', [4,3,9,10,7,8], "Op uw pagina 'Over ons' staat onder 'Hoe is Bestratingen Rotterdam ontstaan?' nog 'Lorem ipsum dolor sit amet' in plaats van uw verhaal."),
+'verdonktuinaanleg': ('verdonktuinaanleg-zoetermeer', 'bouw', 'GARDEN', [0,2,3], "Op uw reviewpagina staat onder 'What they said' nog 'Lorem ipsum dolor sit amet' in plaats van echte reviews."),
+'stapisolatie': ('stapisolatie-wateringen', 'bouw', 'BOUW', [3,2], "Op uw pagina over dakisolatie staat bij een klantreactie nog 'Lorem ipsum dolor sit amet', en er staat nog een 'Hello world!'-bericht online."),
+'hameni': ('hameni-gouda', 'bouw', 'WINDOW', [], "Op uw contactpagina staat onder het formulier nog 'Lorem ipsum dolor sit amet' als tekst."),
+'gilbertisolatie': ('gilbertisolatie-maasland', 'bouw', 'BOUW', [], "Op uw FAQ-pagina staat nog 'FAQ Style V1', 'our mission' en 'Lorem ipsum', en er staat nog een 'Hallo wereld!'-bericht online."),
+'aaloodgieter': ('aaloodgieter-spijkenisse', 'bouw', 'LOOD', [0,5,6,10,3,8], "Op uw pagina 'Over ons' staat bij Alex Aaldijk nog 'Lorem ipsum dolor sit amet' als citaat, en bij de klantervaringen ook."),
+'duro-techniek': ('durotechniek-barendrecht', 'bouw', 'AIRCO', [0,7,9,10,11], "Op uw site staat nog het standaardbericht 'Hello world!' van WordPress."),
+'mrnbv': ('mrnbv-denhaag', 'bouw', 'BOUW', [1,11,10,2,4,7], "Op uw homepage staat bij 'Stukadoor & Schilderwerken' nog 'Lorem ipsum dolor sit amet', en er staat nog een blogbericht over 'Better stretching for better fitness'."),
+'simkro': ('simkro-denhaag', 'bouw', 'BOUW', [0], "Op uw homepage staat onder 'Onze diensten' nog 'Click here to change this text. Lorem ipsum dolor sit amet'."),
+'hvanhoek': ('hvanhoek-teraar', 'bouw', 'BOUW', [5,0,2,6,7,4], "Op uw projectpagina's staat bij de klantreview nog 'Voor- en achternaam' met 'Lorem ipsum' in plaats van een echte review."),
+'dakspecialist-spijkenisse': ('dakspecialist-spijkenisse', 'bouw', 'DAK', [10,4,6,3], "Op uw site staat onder 'About our Blog' nog de Engelse voorbeeldtekst 'Lorem Ipsum is simply dummy text'."),
+'rvadakbedekking': ('rvadakbedekking-dordrecht', 'bouw', 'DAK', [11], "Op uw site staat nog het standaardbericht 'Hallo wereld!' van WordPress, ook als 'Vorige' onder uw projectpagina."),
+'vaneltenelektro': ('vaneltenelektro-rotterdam', 'bouw', 'ELEC', [], "Op uw projectpagina's (zoals Laurens Ludwina en Hillegonda woningbouw) staat nog 'Lorem ipsum dolor sit amet' in plaats van een beschrijving."),
+'adtotaaltechniek': ('adtotaaltechniek-denhaag', 'bouw', 'LOOD', [3,5], "Op uw blog staat nog het standaardbericht 'Hello world! Welcome to WordPress.'"),
+'coinstallatietechniek': ('coinstallatie-dordrecht', 'bouw', 'LOOD', [2,7,8,5,9,10], "Op uw site staat nog het standaardbericht 'Hello world!' van WordPress, met '1234' als auteur."),
+'dezonelektrotechniek': ('dezonelektro-rotterdam', 'bouw', 'ELEC', [9,6,0,4,10,7], "Op uw blogpagina staat nog 'Lorem ipsum dolor sit amet' uit 2017, en er staan nog een 'Hello world!'-bericht en een 'Sample Page' online."),
+'rhandyman': ('rhandyman-leiden', 'bouw', 'BOUW', [2,7,1,5,4,8], "Op uw homepage staat onder 'Wat zeggen mijn klanten?' nog 'Lorem ipsum dolor sit amet' in plaats van echte reacties."),
+'gumbs-onderhoud': ('gumbsonderhoud-rotterdam', 'bouw', 'BOUW', [0,1,2,4,5,6], "Op uw projectpagina staat bij 'Zolderverbouwing' nog 'Lorem ipsum dolor sit amet', en er staat nog een 'Hallo wereld!'-bericht online."),
+'vsmsloopwerken': ('vsmsloopwerken-leiderdorp', 'bouw', 'SLOOP', [], "Op uw blogpagina staat tussen uw projecten nog het standaardbericht 'Hello world! Welcome to WordPress.'"),
+}
+FIX = {
+'simkro': {'city': 'Den Haag', 'name': 'SimKro Totaalbouw en Hijsen', 'brand': 'SimKro'},
+'rhandyman': {'email': 'info@rhandyman.nl'},
+'gumbs-onderhoud': {'email': 'james_gumbs@outlook.com'},
+}
